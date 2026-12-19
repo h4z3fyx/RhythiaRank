@@ -2,11 +2,13 @@
 
 [**Download Rhythia Rank for Windows (.exe)**](https://github.com/h4z3fyx/RhythiaRank-Releases/raw/refs/heads/main/RhythiaRank.exe) · [SHA-256](SHA256SUMS.txt)
 
+**How high could you climb in 30 minutes? How fast could you reach the top 1,000?**
+
+Rhythia Rank turns an offline profile into a personal speedrun. Start the timer, play your maps, then save your time, RP gained and estimated global rank. Try again and see if you can beat your last run.
+
+If you’re banned from online play and still enjoy playing offline, you can also see where your RP would put you on the global and country leaderboards. Your scores stay on your PC. The app doesn’t submit scores, change your ban or give you an official rank.
+
 **Rhythia Rank is an independent project. We are not affiliated with, endorsed by, or sponsored by Capo Games.**
-
-See where your offline RP would put you on the global and country leaderboards. After each completed map, a short popup shows the change in your RP total and estimated position. No scores are uploaded.
-
-The overlay hides when you switch away from Rhythia, including when you open the Alt+Tab switcher.
 
 ## Getting started
 
@@ -17,7 +19,18 @@ The overlay hides when you switch away from Rhythia, including when you open the
 
 ![Settings with sample data](settings.png)
 
-Ranks are estimates based on active players. Ties share a position. The map filter only affects notifications. The game controls your actual RP. Autoplay and replay filtering depends on the markers in saved scores. Custom skins can affect menu detection.
+The overlay hides on Alt+Tab. Ranks are estimates based on active players. Ties share a position. The map filter only affects notifications. The game controls your actual RP. Autoplay and replay filtering depends on the markers in saved scores. Custom skins can affect menu detection.
+
+## Your first speedrun
+
+1. Select an offline profile in Lock mode. For a fair comparison, start each attempt with the same RP.
+2. In Rhythia Rank, choose **Speedrun → Start**. The clock keeps running through menus and Alt+Tab. Use **Pause** and **Resume** if you need a break.
+3. When you reach your target, click **Finish**. Choose **Save run** to keep the result or **Discard** to skip it.
+4. Open **Recent runs** on the Speedrun screen to compare times, estimated global positions and RP gains. Use **Delete** to remove a saved run.
+
+![Speedrun history with sample results](speedrun.png)
+
+The timer is manual. RP gained is the difference between the offline profile’s totals at Start and Finish. Use the same profile throughout. The ranked-only filter affects popups, so unranked plays can still affect your run if the game awards RP. A dash means a value was unavailable.
 
 ## Files
 
@@ -25,12 +38,15 @@ Ranks are estimates based on active players. Ties share a position. The map filt
 | --- | --- |
 | [RhythiaRank.exe](RhythiaRank.exe) | Run the Windows overlay. No installer required. |
 | [SHA256SUMS.txt](SHA256SUMS.txt) | Compare this checksum with the downloaded executable. |
+| [speedrun.png](speedrun.png) | Example run times, estimated ranks and RP gains. |
 | [settings.png](settings.png) | Preview the settings before downloading. |
 | [LICENSE](LICENSE) | License for the application. |
 | [OFL.txt](OFL.txt) | License for the embedded Nunito typeface. |
 | [README.md](README.md) | Download instructions, usage and privacy notes. |
 
 ## Privacy
+
+Saved attempts stay in `%LOCALAPPDATA%\RhythiaRank\runs.json`. Earlier versions stored times in `runs.txt`. A screenshot of your history can reveal when you played.
 
 The app reads the local Rhythia profile and scores without editing them. It checks a small strip of the game window in memory to recognize map selection. It requests leaderboard pages from Rhythia, including the selected country code for regional comparisons. Your player name, scores and screen images stay on your PC.
 
