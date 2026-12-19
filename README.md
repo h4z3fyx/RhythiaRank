@@ -10,6 +10,15 @@ If you’re banned from online play and still enjoy playing offline, you can als
 
 **Rhythia Rank is an independent project. We are not affiliated with, endorsed by, or sponsored by Capo Games.**
 
+## In-game preview
+
+| Map select · top left | After a map · top right |
+| :--- | :--- |
+| <img src="map-select.png" width="475" alt="Demo profile with 17,329 RP, global rank 29 and Polish rank 3"> | <img src="score-submitted.png" width="376" alt="Score submitted. 12 RP gained, 17,329 total, up two places to global rank 29"> |
+| Compare your offline RP with the global and country leaderboards. | See RP gained and your new total as soon as the game saves the score. |
+
+These previews use sample data. When the global rank arrives, the popup gives you the full display time to read it. You can also check **Last map** in the app.
+
 ## Getting started
 
 1. Download the unsigned executable and run it on 64-bit Windows 10 or 11 with .NET Framework 4.8. No installer is needed.
@@ -39,6 +48,8 @@ The timer is manual. RP gained is the difference between the offline profile’s
 | [RhythiaRank.exe](RhythiaRank.exe) | Run the Windows overlay. No installer required. |
 | [SHA256SUMS.txt](SHA256SUMS.txt) | Compare this checksum with the downloaded executable. |
 | [speedrun.png](speedrun.png) | Example run times, estimated ranks and RP gains. |
+| [map-select.png](map-select.png) | Global and country rank preview. |
+| [score-submitted.png](score-submitted.png) | RP gain, total and rank change after a map. |
 | [settings.png](settings.png) | Preview the settings before downloading. |
 | [LICENSE](LICENSE) | License for the application. |
 | [OFL.txt](OFL.txt) | License for the embedded Nunito typeface. |
