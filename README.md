@@ -6,6 +6,8 @@
 
 See where your offline RP would put you on the global and country leaderboards. After each completed map, a short popup shows the change in your RP total and estimated position. No scores are uploaded.
 
+The overlay hides when you switch away from Rhythia, including when you open the Alt+Tab switcher.
+
 ## Getting started
 
 1. Download the unsigned executable and run it on 64-bit Windows 10 or 11 with .NET Framework 4.8. No installer is needed.
@@ -16,6 +18,17 @@ See where your offline RP would put you on the global and country leaderboards. 
 ![Settings with sample data](settings.png)
 
 Ranks are estimates based on active players. Ties share a position. The map filter only affects notifications. The game controls your actual RP. Autoplay and replay filtering depends on the markers in saved scores. Custom skins can affect menu detection.
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| [RhythiaRank.exe](RhythiaRank.exe) | Run the Windows overlay. No installer required. |
+| [SHA256SUMS.txt](SHA256SUMS.txt) | Compare this checksum with the downloaded executable. |
+| [settings.png](settings.png) | Preview the settings before downloading. |
+| [LICENSE](LICENSE) | License for the application. |
+| [OFL.txt](OFL.txt) | License for the embedded Nunito typeface. |
+| [README.md](README.md) | Download instructions, usage and privacy notes. |
 
 ## Privacy
 
