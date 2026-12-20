@@ -1,6 +1,6 @@
 # Rhythia Rank
 
-[**Download Rhythia Rank for Windows (.exe)**](https://github.com/h4z3fyx/RhythiaRank-Releases/raw/refs/heads/main/RhythiaRank.exe) · [SHA-256](SHA256SUMS.txt)
+[**Download Rhythia Rank for Windows (.exe)**](https://github.com/h4z3fyx/RhythiaRank-Releases/releases/latest/download/RhythiaRank.exe) · [Release notes and SHA-256](https://github.com/h4z3fyx/RhythiaRank-Releases/releases/latest)
 
 **How high could you climb in 30 minutes? How fast could you reach the top 1,000?**
 
@@ -45,7 +45,7 @@ The timer is manual. RP gained is the difference between the offline profile’s
 
 | File | Purpose |
 | --- | --- |
-| [RhythiaRank.exe](RhythiaRank.exe) | Run the Windows overlay. No installer required. |
+| [RhythiaRank.exe](https://github.com/h4z3fyx/RhythiaRank-Releases/releases/latest/download/RhythiaRank.exe) | Run the Windows overlay. No installer required. |
 | [SHA256SUMS.txt](SHA256SUMS.txt) | Compare this checksum with the downloaded executable. |
 | [speedrun.png](speedrun.png) | Example run times, estimated ranks and RP gains. |
 | [map-select.png](map-select.png) | Global and country rank preview. |
@@ -63,4 +63,5 @@ The app reads the local Rhythia profile and scores without editing them. It chec
 
 Automatic country selection uses the Windows region. **Detect** optionally checks your IP country with Cloudflare after confirmation. A VPN may change the result.
 
-This repository contains downloads only. [Software license](LICENSE) · [Nunito font license](OFL.txt)
+The app is distributed through GitHub Releases. GitHub automatically generates archives of the public repository. Download the EXE under Assets. [Software license](LICENSE) · [Nunito font license](OFL.txt)
+
