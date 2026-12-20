@@ -1,6 +1,6 @@
 # Rhythia Rank
 
-[**Download Rhythia Rank for Windows (.exe)**](https://github.com/h4z3fyx/RhythiaRank-Releases/releases/latest/download/RhythiaRank.exe) · [Release notes and SHA-256](https://github.com/h4z3fyx/RhythiaRank-Releases/releases/latest)
+[**Download Rhythia Rank for Windows (.exe)**](https://github.com/h4z3fyx/RhythiaRank/releases/latest/download/RhythiaRank.exe) · [Release notes and SHA-256](https://github.com/h4z3fyx/RhythiaRank/releases/latest)
 
 **How high could you climb in 30 minutes? How fast could you reach the top 1,000?**
 
@@ -45,7 +45,7 @@ The timer is manual. RP gained is the difference between the offline profile’s
 
 | File | Purpose |
 | --- | --- |
-| [RhythiaRank.exe](https://github.com/h4z3fyx/RhythiaRank-Releases/releases/latest/download/RhythiaRank.exe) | Run the Windows overlay. No installer required. |
+| [RhythiaRank.exe](https://github.com/h4z3fyx/RhythiaRank/releases/latest/download/RhythiaRank.exe) | Run the Windows overlay. No installer required. |
 | [SHA256SUMS.txt](SHA256SUMS.txt) | Compare this checksum with the downloaded executable. |
 | [speedrun.png](speedrun.png) | Example run times, estimated ranks and RP gains. |
 | [map-select.png](map-select.png) | Global and country rank preview. |
